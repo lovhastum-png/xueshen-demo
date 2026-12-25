@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>此间岁月 · 学神 ｜ 秋季月考 · 3D 对比版</title>
+ <meta name="description" content="秋季月考开场！击退文具怪，选择学长祝福，挑战班主任王老师。支持 2D / 3D 一键切换。">
+ <meta property="og:title" content="此间岁月 · 学神 ｜ 秋季月考">
+ <meta property="og:description" content="一场会打起来的月考。推荐用电脑键鼠试玩。">
+ <meta property="og:image" content="https://lovhastum-png.github.io/xueshen-demo/cover.jpg">
+ <link rel="preload" href="Mage.glb" as="fetch" crossorigin><link rel="preload" href="Rogue.glb" as="fetch" crossorigin>
+<style>
+*{box-sizing:border-box;user-select:none}
+body{margin:0;background:#100e16;display:grid;place-items:center;height:100dvh;overflow:hidden}
+canvas{display:block;width:min(100vw,177.777778dvh);height:auto;aspect-ratio:16/9;touch-action:none;outline:0}
+#load{position:absolute;color:#ffe2b0;font:24px KaiTi,serif;letter-spacing:.2em}
+canvas{position:absolute;inset:0;margin:auto}#load{padding:12px;background:#18111c}
+ #load{inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(#140b18bf,#140b18e8),url(cover.jpg) center/cover;font-size:clamp(17px,2.8vw,36px);gap:1.2em;text-align:center}
+ #load:after{content:'';width:5em;height:3px;background:linear-gradient(90deg,transparent,#ffbd59,transparent);animation:pulse 1s infinite alternate}
+ @keyframes pulse{to{transform:scaleX(1.8);opacity:.4}}
+ #mobile{display:none}@media(pointer:coarse) and (orientation:portrait){#mobile{display:block;position:absolute;bottom:10%;color:#ffd498;font:15px sans-serif;text-align:center;line-height:1.8}}
+ </style></head>
+<body><canvas width="1600" height="900" tabindex="0" aria-label="此间岁月 学神。回车开始，WASD 移动，左键连斩，右键引爆，空格冲刺，按住 E 选择技能，Esc 暂停查看帮助"></canvas>
+<div id="load">正在布置考场…</div>
+<div id="mobile">横屏可查看游戏画面<br>完整操作请使用电脑键盘和鼠标</div>
+<script src="play.js" defer onerror="document.getElementById('load').textContent='加载失败，请刷新重试'"></script>
+</body></html>
