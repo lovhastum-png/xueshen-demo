@@ -1,3 +1,8 @@
+此间岁月 · 学神 ｜ 横屏试玩版
+
+学神主角 v2 角色模型与旧动作数据：项目团队自制 / 自供，仅用于本项目。
+（角色外观由「学神主角-轻量版-v2.glb」提供，动作沿用项目旧有 VRoid 动作数据并在运行时重定向。）
+
 KayKit Adventurers 1.0 - Rogue and Mage, modified.
 https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0
 
